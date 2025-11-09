@@ -1,0 +1,6 @@
+5
+1024,Noah Hughes,9,9,9,55
+1025,Ava Mitchell,15,15,15,82
+1021,Emma Carter,15,15,15,88
+1023,Olivia Bennett,18,18,18,95
+1026,Liam Johnson,12,12,12,78
